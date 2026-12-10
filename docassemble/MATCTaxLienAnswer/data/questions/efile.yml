@@ -293,13 +293,13 @@ id: user-wants-efile
 question: |
   Do you want to e-file this document directly with the court?
 subquestion: |
-  You can electronically-file (e-file) this document with the Land Court!
+  You can electronically file (e-file) this document with the Land Court!
 
   This means you don't have to print out the document. The court
   will communicate with you through your email or phone.
 
   You will have to provide your email to e-file this document. If you don't wish to provide that,
-  you can choose not to efile.
+  you can choose not to e-file.
 fields:
   - Do you want to e-file?: user_wants_efile
     datatype: yesnoradio
